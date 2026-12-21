@@ -1,0 +1,252 @@
+<header class="header">
+  <a href="#home" class="logo">OXY<span>JOY.</span></a>
+  <button class="menu-toggle" id="menuToggle">☰</button>
+  <nav id="navMenu">
+    <a href="#home">Home</a>
+    <a href="#products">Products</a>
+    <a href="#order">Order</a>
+    <a href="#about">About</a>
+    <a href="#contact">Contact</a>
+  </nav>
+  <a href="tel:+918983472076" class="header-call">Call Us ↗</a>
+</header>
+
+<main>
+  <section class="hero" id="home">
+    <div class="hero-content">
+      <span class="tag">✦ PURE REFRESHMENT</span>
+      <h1>Refresh Your<br><span>Every Moment.</span></h1>
+      <p>Discover OXYJOY packaged drinking water for your home, business and everyday needs.</p>
+      <div class="hero-actions">
+        <a href="#products" class="btn btn-gold">Explore Products ↗</a>
+        <a href="#contact" class="btn btn-outline">Contact Us</a>
+      </div>
+      <div class="hero-note">● Product enquiries through Yash Enterprises</div>
+    </div>
+
+    <div class="hero-visual">
+      <div class="glow"></div>
+      <div class="hero-bottle">
+        <div class="bottle-cap"></div>
+        <div class="bottle-body">
+          <div class="bottle-shine"></div>
+          <div class="bottle-brand">OXY<span>JOY</span></div>
+          <div class="bottle-caption">PACKAGED DRINKING WATER</div>
+        </div>
+      </div>
+      <div class="floating-text">PURE<br>REFRESHMENT</div>
+      <div class="circle-decoration"></div>
+    </div>
+  </section>
+
+  <section class="trust-strip">
+    <div><strong>10+</strong><span>Years of experience</span></div>
+    <div><strong>400+</strong><span>Stores served</span></div>
+    <div><strong>6</strong><span>Product options</span></div>
+  </section>
+
+  <section class="section" id="products">
+    <div class="section-heading">
+      <div>
+        <span class="tag">OUR COLLECTION</span>
+        <h2>Choose Your <span>Product.</span></h2>
+        <p>Prices and packaging details are displayed below.</p>
+      </div>
+      <a href="#order" class="text-link">View cart ↗</a>
+    </div>
+
+    <div class="product-grid">
+      <article class="product-card">
+        <div class="product-visual">
+          <div class="product-bottle b-small"><span>OXYJOY</span></div>
+          <span class="product-size">200 ML</span>
+        </div>
+        <div class="product-info">
+          <h3>OXYJOY 200 ML</h3>
+          <p>48 bottles per box</p>
+          <div class="price">₹350 <small>/ box</small></div>
+          <button class="add-btn" data-product="200 ML">＋ Add Box</button>
+        </div>
+      </article>
+
+      <article class="product-card">
+        <div class="product-visual">
+          <div class="product-bottle b-medium"><span>OXYJOY</span></div>
+          <span class="product-size">500 ML</span>
+        </div>
+        <div class="product-info">
+          <h3>OXYJOY 500 ML</h3>
+          <p>24 bottles per box</p>
+          <div class="price">₹140 <small>/ box</small></div>
+          <button class="add-btn" data-product="500 ML">＋ Add Box</button>
+        </div>
+      </article>
+
+      <article class="product-card">
+        <div class="product-visual">
+          <div class="product-bottle b-large"><span>OXYJOY</span></div>
+          <span class="product-size">1 LITRE</span>
+        </div>
+        <div class="product-info">
+          <h3>OXYJOY 1 LITRE</h3>
+          <p>12 bottles per box</p>
+          <div class="price">₹100 <small>/ box</small></div>
+          <button class="add-btn" data-product="1 LITRE">＋ Add Box</button>
+        </div>
+      </article>
+
+      <article class="product-card">
+        <div class="product-visual">
+          <div class="product-bottle b-xl"><span>OXYJOY</span></div>
+          <span class="product-size">2 LITRE</span>
+        </div>
+        <div class="product-info">
+          <h3>OXYJOY 2 LITRE</h3>
+          <p>9 bottles per box</p>
+          <div class="price">₹200 <small>/ box</small></div>
+          <button class="add-btn" data-product="2 LITRE">＋ Add Box</button>
+        </div>
+      </article>
+
+      <article class="product-card">
+        <div class="product-visual">
+          <div class="product-bottle b-jar"><span>OXYJOY</span></div>
+          <span class="product-size">5 LITRE</span>
+        </div>
+        <div class="product-info">
+          <h3>OXYJOY 5 LITRE JAR</h3>
+          <p>1 jar per unit</p>
+          <div class="price">₹55 <small>/ jar</small></div>
+          <button class="add-btn" data-product="5 LITRE">＋ Add Jar</button>
+        </div>
+      </article>
+
+      <article class="product-card">
+        <div class="product-visual">
+          <div class="product-bottle b-bigjar"><span>OXYJOY</span></div>
+          <span class="product-size">20 LITRE</span>
+        </div>
+        <div class="product-info">
+          <h3>OXYJOY 20 LITRE JAR</h3>
+          <p>1 jar per unit</p>
+          <div class="price">₹50 <small>/ jar</small></div>
+          <button class="add-btn" data-product="20 LITRE">＋ Add Jar</button>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <section class="section order-section" id="order">
+    <div class="section-heading">
+      <div>
+        <span class="tag">YOUR ORDER</span>
+        <h2>Shopping <span>Cart.</span></h2>
+        <p>Add products and see your bill update automatically.</p>
+      </div>
+    </div>
+
+    <div class="order-layout">
+      <div class="panel cart-panel">
+        <h3>Selected Products</h3>
+        <div id="cartItems">
+          <p class="empty-cart">Your cart is empty. Add a product to begin.</p>
+        </div>
+
+        <div class="bill-summary">
+          <div class="bill-line">
+            <span>Total boxes / jars</span>
+            <strong id="cartCount">0</strong>
+          </div>
+          <div class="bill-line">
+            <span>Total bottles in boxes</span>
+            <strong id="bottleCount">0</strong>
+          </div>
+          <div class="bill-line grand-total">
+            <span>Total Bill</span>
+            <strong id="billTotal">₹0</strong>
+          </div>
+          <p class="bill-note">Delivery charges and applicable taxes, if any, are not included.</p>
+        </div>
+      </div>
+
+      <div class="panel customer-panel">
+        <h3>Customer Details</h3>
+        <form id="orderForm">
+          <label for="orderName">Full Name *</label>
+          <input id="orderName" type="text" placeholder="Enter your name" required>
+
+          <label for="orderPhone">Mobile Number *</label>
+          <input id="orderPhone" type="tel" inputmode="numeric" maxlength="10" placeholder="10-digit mobile number" required>
+
+          <label for="shopName">Shop / Business Name</label>
+          <input id="shopName" type="text" placeholder="Your shop or business">
+
+          <label for="deliveryAddress">Delivery Address *</label>
+          <textarea id="deliveryAddress" rows="3" placeholder="Enter complete address" required></textarea>
+
+          <label for="orderMessage">Additional Message</label>
+          <textarea id="orderMessage" rows="2" placeholder="Any additional requirements?"></textarea>
+
+          <button class="btn btn-gold full-btn" type="submit">
+            Send Order on WhatsApp ↗
+          </button>
+          <p class="form-note">Review your prepared order message in WhatsApp and press Send.</p>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <section class="section about" id="about">
+    <div class="about-visual">
+      <div class="about-circle">
+        <strong>OXY<span>JOY</span></strong>
+        <small>PURE REFRESHMENT</small>
+      </div>
+    </div>
+    <div class="about-content">
+      <span class="tag">ABOUT THE BUSINESS</span>
+      <h2>Quality Service.<br><span>Reliable Supply.</span></h2>
+      <p>OXYJOY is a packaged drinking water brand. Yash Enterprises works as a supplier and distributor.</p>
+      <p>Yash Enterprises has 10 years of business experience and has served more than 400 stores, according to the business information provided.</p>
+      <a href="#contact" class="btn btn-gold">Contact Us ↗</a>
+    </div>
+  </section>
+
+  <section class="section business-section">
+    <span class="tag">WHO WE SERVE</span>
+    <h2>For Every <span>Business.</span></h2>
+    <div class="business-grid">
+      <div class="business-card"><span>01</span><h3>Retail Stores</h3><p>Product enquiries for shops and retailers.</p></div>
+      <div class="business-card"><span>02</span><h3>Hotels</h3><p>Water product enquiries for hospitality.</p></div>
+      <div class="business-card"><span>03</span><h3>Offices</h3><p>Product options for workplaces.</p></div>
+      <div class="business-card"><span>04</span><h3>Restaurants</h3><p>Product enquiries for restaurants.</p></div>
+    </div>
+  </section>
+
+  <section class="contact-section" id="contact">
+    <span class="tag">LET'S CONNECT</span>
+    <h2>Let's Make Your<br><span>Enquiry Simple.</span></h2>
+    <p>Contact Yash Enterprises for OXYJOY product enquiries.</p>
+    <div class="contact-actions">
+      <a class="btn btn-gold" href="tel:+918983472076">☎ Call 8983472076</a>
+      <a class="btn btn-outline" href="https://wa.me/918983472076" target="_blank" rel="noopener">WhatsApp ↗</a>
+    </div>
+  </section>
+</main>
+
+<footer class="footer">
+  <a href="#home" class="logo">OXY<span>JOY.</span></a>
+  <p>OXYJOY product enquiries · Supplier and distributor: Yash Enterprises</p>
+  <p>Phone: 8983472076</p>
+  <small>© <span id="year"></span> OXYJOY. All rights reserved.</small>
+</footer>
+
+<div class="floating-cart">
+  <div>
+    <strong id="floatingCount">0 items</strong>
+    <small>In your cart</small>
+  </div>
+  <a href="#order">View Cart ↓</a>
+</div>
+
+<div id="toast" class="toast" role="status" aria-live="polite"></div>
